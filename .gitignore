@@ -1,4 +1,4 @@
-HELP.md
+git commit -m "Initial commit - Spring Boot CI/CD project"HELP.md
 target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
